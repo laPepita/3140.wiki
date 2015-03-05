@@ -30,6 +30,15 @@ Robert Defines the Turing machine and runs though the typical execution of one.
 
 Start state, accepting state, transitions and loops etc....
 
-Robert Ran a python fi
+Robert Ran a python file that implemented a Turing machine in XML.
+
+We then looked at variations on Turing machines etc.... 
+
+Finally we cover **XML** (Extendable Markup Language)
+We want to represent our Turing machines as a file so we can share and what not.  We don't want to waste our time writing a parser...  So we will use XML to define the Turing machine.  It is a mater of Serialization/Deserialization. 
+
+XML is really similar to HTML with opening tags and closing tags. (ex. <faculty> </faculty> )  You have **attributes and Elements**. Attributes go in the tags and must have quotes.  Use notepad ++ to write XML. Some project hints are giving when access objects from XML with a Python library (SEE LAST FEW SLIDES OF LECTURE)
+
+#### END WEEK 1
 
 
