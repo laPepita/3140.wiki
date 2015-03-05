@@ -11,3 +11,10 @@ We will be using Kivy touchscreen app library for python, not Java as they have 
 We will be using XP and Scrum development methodologies.
 
 Focus on performance, testing, documentation, GUI and other things such as software life cycle. 
+
+--------
+## Lecture 2
+
+### An intro to Turing machines
+
+
