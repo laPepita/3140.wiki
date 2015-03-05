@@ -26,4 +26,9 @@ A Turing machine is not an efficient design for general purpose computing. It is
 
 It is a useful **teaching tool**.
 
+Robert Defines the Turing machine and runs though the typical execution of one.
+
+Start state, accepting state, transitions and loops etc....
+
+
 
