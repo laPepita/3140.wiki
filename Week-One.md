@@ -30,5 +30,6 @@ Robert Defines the Turing machine and runs though the typical execution of one.
 
 Start state, accepting state, transitions and loops etc....
 
+Robert Ran a python fi
 
 
