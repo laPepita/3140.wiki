@@ -17,4 +17,13 @@ Focus on performance, testing, documentation, GUI and other things such as softw
 
 ### An intro to Turing machines
 
+Difficulty: What is the definition of "algorithm"?
+Turing said: an algorithm is a Turing machine which completes its computation in a finite time, what ever the input.
+
+Stated the Church-Turing thesis: Anything you can compute, you can compute on a Turning machine. (maybe with the use of universal Turning machines)
+
+A Turing machine is not an efficient design for general purpose computing. It is however useful for **reasoning** about computability. For instance; Cokk's Theorem
+
+It is a useful **teaching tool**.
+
 
