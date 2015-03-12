@@ -93,3 +93,4 @@ Ideally, **Aglie development is risk focused**
   * It is everyone's responsibility not just the project manager
 
 
+Agile can go wrong; it doesn't prevent failed projects.
