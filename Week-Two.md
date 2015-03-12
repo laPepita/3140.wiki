@@ -41,4 +41,55 @@ SEE HERE - http://agilemanifesto.org/principles.html
  * small self organised teams working face to face
  * Concentration on a few key best practices
 
+### Lecture #2 **Risk Management**
+
+**Risk* - a situation that involves exposure to danger but in our context a **risk** is something that may or may not happen.
+
+If something's **certain**, it is not a risk but an **issue*.
+
+###### Risk Mitigation
+What we try to do is come up with strategies ti make **the problem less likely, or its impact is less severe** 
+
+ * Contingency planning
+
+##### What kids of risks are there is a software development project??
+
+ * Some can affect any project
+   * loss of team member
+   * customer pulling out
+   * customer changes requirements
+   * some rare (natural disaster)
+   * some common (bad cold outbreak in winter)
+ 
+ * Some can be project specific
+   * Third party library unstable or insecure, requirements not properly communicated or understood
+   * how do you test a video player adequately
+   * Usefulness to customer
+   * Compliance (legal? Patent?)
+
+Risk can affect many things...
+   * cost
+   * time
+   * scope 
+
+##### Quantifying risk
+We must estimate impact and probability 
+
+**IMPACT** of a risk - how badly would it affect the project?
+You can quantify in terms of money or in terms of scale
+
+**likelihood** of a risk - how likely is it to happen?
+You can measure in several different ways
+  * probability
+  * points
+  * low, med, high
+
+The purpose of doing this is to determine which risks we choose to mitigate and how we go about mitigating the issue.  Higher probability the more effort you should put in to mitigate the issue.
+
+Ideally, **Aglie development is risk focused**
+  * Eliminate risks early
+  * re-evaluate risks at the start of every iteration
+  * if new risks are discovered then discuss with team and add to list if warrented
+  * It is everyone's responsibility not just the project manager
+
 
