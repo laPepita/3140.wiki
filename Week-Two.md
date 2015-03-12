@@ -94,3 +94,13 @@ Ideally, **Aglie development is risk focused**
 
 
 Agile can go wrong; it doesn't prevent failed projects.
+
+You can use a risk matrix, risk register or a few others
+
+![risk matrix](http://blog.vtc.com/wp-content/uploads/2012/12/image-a.png)
+
+Risk burn-down chart
+![risk burn down chart](http://www.mountaingoatsoftware.com/uploads/blog/risk-census.jpg)
+
+
+There has been many issues in 4002
