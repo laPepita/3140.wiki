@@ -20,4 +20,10 @@ Enter: **Widgets**.
 
 **How do you draw the dialog box??**
 See lecture slides if you really want to know.
+
+There is't much in this lecture but the intro to OOP with events and widgets..... Do some research for the assignment etc... Kivy.
+
+END LECTURE 1
+
+
    
