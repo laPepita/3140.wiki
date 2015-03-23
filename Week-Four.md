@@ -6,7 +6,7 @@ Requirements- what
 Design – how
  *  “The method GradesReport will extract student reports for a unit from the StudentRecord table, sort them according to the StudentNumber field, and call the DisplayReport method to display the data”
 
-##### Agile approah to requirements
+### Agile approach to requirements
 
 **Get detailed requirements as we go.**
  *  Capture them as user stories.
